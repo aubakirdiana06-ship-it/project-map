@@ -1,0 +1,10 @@
+streamlit
+geopandas
+shapely
+rasterio
+matplotlib
+matplotlib-scalebar
+pypdf
+python-docx
+google-genai
+pydantic
